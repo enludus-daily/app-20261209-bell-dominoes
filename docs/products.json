@@ -3,15 +3,23 @@
   "products": [
     {
       "type": "NON_CONSUMABLE",
-      "productId": "com.enludus.daily.template.pro",
-      "referenceName": "Pro",
+      "productId": "com.enludus.daily.032.pro",
+      "referenceName": "Belltower Pro",
       "price": 480,
       "familySharable": true,
-      "reviewNote": "Pro を買うと、すべての〇〇と詳しい振り返りが使えます。課金の画面は設定 > Pro から開けます。",
+      "reviewNote": "Pro を買うと、塔の 41〜100 階、過ぎた 30 日の「今日の階」、鐘の音色（ガラス・木）が使えます。課金の画面は ホーム > 設定（歯車）> Pro について から開けます。41 階は購入前に 1 回だけ無料で遊べます。",
       "reviewScreenshot": "docs/iap/paywall.png",
       "localizations": [
-        {"locale": "ja", "name": "Pro", "description": "すべての〇〇と詳しい振り返り"},
-        {"locale": "en-US", "name": "Pro", "description": "All 〇〇 and detailed reviews"}
+        {
+          "locale": "ja",
+          "name": "鐘の塔 Pro",
+          "description": "41〜100 階・過ぎた 30 日・鐘の音色"
+        },
+        {
+          "locale": "en-US",
+          "name": "Belltower Pro",
+          "description": "Floors 41–100, past 30 days, bell sounds"
+        }
       ]
     }
   ]

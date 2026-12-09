@@ -1,42 +1,982 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%lld 回目で鳴らしきった": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Rang them all on push %lld"
           }
         }
       }
     },
-    "リセット": {
+    "%lld 日前の階": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Floor from %lld days ago"
           }
         }
       }
     },
-    "1 たす": {
+    "%lld 階": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "Floor %lld"
           }
         }
       }
     },
-    "回数 %lld": {
+    "%lld 階、1 回だけ試せる": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "Floor %lld, one free try"
+          }
+        }
+      }
+    },
+    "%lld 階、Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Floor %lld, Pro"
+          }
+        }
+      }
+    },
+    "%lld 階、まだ登れない": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Floor %lld, not reached yet"
+          }
+        }
+      }
+    },
+    "%lld 階、星 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Floor %1$lld, %2$lld stars"
+          }
+        }
+      }
+    },
+    "%lld 階を登る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Climb to %lld"
+          }
+        }
+      }
+    },
+    "%lld日前": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "-%lldd"
+          }
+        }
+      }
+    },
+    "1 回目の「押す」で全部つながった": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every bell on the first push"
+          }
+        }
+      }
+    },
+    "1 段上のマスを打つ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hits one step up"
+          }
+        }
+      }
+    },
+    "1 階あたり 約 8 円。広告なし・買い切り・家族で共有できます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pennies per floor. No ads, one-time purchase, Family Sharing."
+          }
+        }
+      }
+    },
+    "40 階まで": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up to 40"
+          }
+        }
+      }
+    },
+    "41 階は買う前に 1 回試せる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try floor 41 once before buying"
+          }
+        }
+      }
+    },
+    "41〜100 階（60 階ぶん）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Floors 41–100 (60 more)"
+          }
+        }
+      }
+    },
+    "Pro と使い方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro & help"
+          }
+        }
+      }
+    },
+    "Pro にする %@（買い切り）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Pro %@ (one-time)"
+          }
+        }
+      }
+    },
+    "Pro について": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Pro"
+          }
+        }
+      }
+    },
+    "Pro を使っています": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro"
+          }
+        }
+      }
+    },
+    "ありがとうございます。塔の上が開きました": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you! The upper tower is open"
+          }
+        }
+      }
+    },
+    "いまは購入できません": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchases aren't available right now"
+          }
+        }
+      }
+    },
+    "ここから上は Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro above here"
+          }
+        }
+      }
+    },
+    "となりの 1 マスを倒す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Topples the next cell"
+          }
+        }
+      }
+    },
+    "ばね": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spring"
+          }
+        }
+      }
+    },
+    "やり直す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        }
+      }
+    },
+    "ガラスの鐘": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glass bells"
+          }
+        }
+      }
+    },
+    "ドミノ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Domino"
+          }
+        }
+      }
+    },
+    "プライバシーと記録": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy & records"
+          }
+        }
+      }
+    },
+    "今日": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      }
+    },
+    "今日だけ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today only"
+          }
+        }
+      }
+    },
+    "今日の階": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's Floor"
+          }
+        }
+      }
+    },
+    "今日は鳴らした・星 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done today · %lld stars"
+          }
+        }
+      }
+    },
+    "光る置き場にドミノを置く。置ける数は階ごとに決まっている。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Place dominoes on the glowing spots. Each floor gives you a fixed number."
+          }
+        }
+      }
+    },
+    "光る置き場をタップして駒を置く。もう一度タップで外す。置けたら「押す」。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap a glowing spot to place a piece, tap again to remove it. Then hit Push."
+          }
+        }
+      }
+    },
+    "全員に同じ 1 階。日付が変わると新しい階になる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Same floor for everyone. A new one every day"
+          }
+        }
+      }
+    },
+    "全部の鐘が鳴った": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All bells rang!"
+          }
+        }
+      }
+    },
+    "全部鳴らす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ring them all"
+          }
+        }
+      }
+    },
+    "共有": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        }
+      }
+    },
+    "効果音と鐘の音": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound effects & bells"
+          }
+        }
+      }
+    },
+    "塔の階。鐘 %lld 個、花瓶 %lld 個": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tower floor. %1$lld bells, %2$lld vases"
+          }
+        }
+      }
+    },
+    "塔は 100 階まで。上の階ほど、重いドミノとばねの組み合わせが深くなる。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The tower goes up to floor 100. The higher you climb, the trickier heavy dominoes and springs get."
+          }
+        }
+      }
+    },
+    "塔へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tower"
+          }
+        }
+      }
+    },
+    "塔へ戻る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to tower"
+          }
+        }
+      }
+    },
+    "塔を登る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start climbing"
+          }
+        }
+      }
+    },
+    "復元しました": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase restored"
+          }
+        }
+      }
+    },
+    "復元できる購入が見つかりませんでした": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchase found to restore"
+          }
+        }
+      }
+    },
+    "戻す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "承認を待っています": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval"
+          }
+        }
+      }
+    },
+    "押した回数 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pushes: %lld"
+          }
+        }
+      }
+    },
+    "押す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Push"
+          }
+        }
+      }
+    },
+    "振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "旋律": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melody"
+          }
+        }
+      }
+    },
+    "星": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stars"
+          }
+        }
+      }
+    },
+    "星 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld stars"
+          }
+        }
+      }
+    },
+    "最初の 1 枚を押すと、連鎖が始まる。置き方がずれると、そこで止まる。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Push the first domino to start the chain. One gap and it stops right there."
+          }
+        }
+      }
+    },
+    "木の鐘": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wooden bells"
+          }
+        }
+      }
+    },
+    "次の階へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next floor"
+          }
+        }
+      }
+    },
+    "次へ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "残り %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld left"
+          }
+        }
+      }
+    },
+    "登った階": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Floors"
+          }
+        }
+      }
+    },
+    "真鍮": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brass"
+          }
+        }
+      }
+    },
+    "真鍮の鐘": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brass bells"
+          }
+        }
+      }
+    },
+    "空きを 1 マスこえて届く": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reaches over one gap"
+          }
+        }
+      }
+    },
+    "続けて %lld 日": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld-day streak"
+          }
+        }
+      }
+    },
+    "置き場 %lld-%lld：ばね": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spot %1$lld-%2$lld: spring"
+          }
+        }
+      }
+    },
+    "置き場 %lld-%lld：ドミノ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spot %1$lld-%2$lld: domino"
+          }
+        }
+      }
+    },
+    "置き場 %lld-%lld：空き": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spot %1$lld-%2$lld: empty"
+          }
+        }
+      }
+    },
+    "置き場 %lld-%lld：重いドミノ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spot %1$lld-%2$lld: heavy domino"
+          }
+        }
+      }
+    },
+    "置き直す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rearrange"
+          }
+        }
+      }
+    },
+    "置く": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Place"
+          }
+        }
+      }
+    },
+    "花瓶が割れた": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A vase broke"
+          }
+        }
+      }
+    },
+    "花瓶は倒さない": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't break the vases"
+          }
+        }
+      }
+    },
+    "記録は端末の中だけに保存し、外へ送りません。広告・ログイン・解析はありません。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your records stay on this device and are never sent anywhere. No ads, no login, no analytics."
+          }
+        }
+      }
+    },
+    "設定": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "購入できませんでした。もう一度お試しください": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase failed. Please try again"
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore Purchase"
+          }
+        }
+      }
+    },
+    "通信のよい所で開き直してください": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again with a good connection"
+          }
+        }
+      }
+    },
+    "連鎖が止まった所に、駒が足りないかもしれない": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Look where the chain stopped. A piece may be missing"
+          }
+        }
+      }
+    },
+    "連鎖が花瓶まで届いた。どこで止めるかを見直そう": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The chain reached a vase. Rethink where it should stop"
+          }
+        }
+      }
+    },
+    "連鎖で、塔の鐘を全部鳴らせ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain dominoes. Ring every bell"
+          }
+        }
+      }
+    },
+    "遊び方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to play"
+          }
+        }
+      }
+    },
+    "遊び方をもう一度見る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the tutorial again"
+          }
+        }
+      }
+    },
+    "過ぎた 30 日の「今日の階」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The last 30 days of Today's Floor"
+          }
+        }
+      }
+    },
+    "重いドミノ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heavy"
+          }
+        }
+      }
+    },
+    "鐘 %lld 個のうち %lld 個が鳴った": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$lld of %1$lld bells rang"
+          }
+        }
+      }
+    },
+    "鐘があと %lld 個": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld bells to go"
+          }
+        }
+      }
+    },
+    "鐘が鳴るたびに音が重なって旋律になる。花瓶まで倒すと失敗。広告なし・記録は端末の中だけ。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each bell adds a note to the melody. Knock over a vase and the floor fails. No ads, records stay on your device."
+          }
+        }
+      }
+    },
+    "鐘の塔 Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belltower Pro"
+          }
+        }
+      }
+    },
+    "鐘の塔ドミノ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belltower Dominoes"
+          }
+        }
+      }
+    },
+    "鐘の塔ドミノ 毎日の階 %lld\n%lld %lld 回で鳴らした": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belltower Dominoes Day %lld\n%lld %lld pushes"
+          }
+        }
+      }
+    },
+    "鐘の旋律": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BELL MELODY"
+          }
+        }
+      }
+    },
+    "鐘の音色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bell sound"
+          }
+        }
+      }
+    },
+    "鐘の音色：ガラス・木": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bell sounds: glass and wood"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "音と振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound & haptics"
+          }
+        }
+      }
+    },
+    "鳴った鐘 %lld / %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bells rung %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "鳴らした鐘": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bells"
+          }
+        }
+      }
+    },
+    "鳴らす・割らない": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ring, don't break"
           }
         }
       }

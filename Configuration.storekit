@@ -1,0 +1,21 @@
+{
+  "identifier" : "B3E1C0DE-0032-4BE1-A000-000000000032",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "480",
+      "familyShareable" : true,
+      "internalID" : "6743200032",
+      "localizations" : [
+        { "description" : "41〜100 階・過ぎた 30 日の今日の階・鐘の音色", "displayName" : "鐘の塔 Pro", "locale" : "ja" },
+        { "description" : "Floors 41–100, the last 30 days, and new bell sounds", "displayName" : "Belltower Pro", "locale" : "en_US" }
+      ],
+      "productID" : "com.enludus.daily.032.pro",
+      "referenceName" : "Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_failTransactionsEnabled" : false, "_locale" : "ja", "_storefront" : "JPN", "_storeKitErrors" : [] },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}
