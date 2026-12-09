@@ -221,7 +221,7 @@ struct PlayView: View {
                 noteChip(icon: "square.dashed", Text("置き場 \(lv.spots.count)"))
                 noteChip(icon: "square.stack.3d.up.fill", Text("駒 \(lv.pieceCount)"))
             }
-            ForEach(tips, id: \.self) { tip in
+            ForEach(Array(tips.enumerated()), id: \.offset) { _, tip in
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Image(systemName: "lightbulb.fill").font(.caption2).foregroundStyle(Theme.brass)
                     Text(tip)
