@@ -93,8 +93,8 @@ struct Level: Sendable {
         return Self.height - 1
     }
 
-    /// 描く最初の段。少なくとも 5 段は見せる
-    var firstVisibleRow: Int { max(0, min(contentTop - 1, Self.height - 5)) }
+    /// 描く最初の段。塔の部屋（梁・窓）が見えるよう、いつも 7 段すべて描く
+    var firstVisibleRow: Int { 0 }
 
     var solutionMap: [GridPoint: Piece] {
         Dictionary(uniqueKeysWithValues: solution.map { ($0.point, $0.piece) })

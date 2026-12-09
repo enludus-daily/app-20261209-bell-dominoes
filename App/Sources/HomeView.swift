@@ -193,7 +193,10 @@ struct HomeView: View {
                 .padding(.bottom, 8)
             }
             .scrollIndicators(.hidden)
-            .onAppear {
+            .defaultScrollAnchor(.bottom)
+            .task {
+                // 塔ができあがってから、いま登る階まで動かす
+                try? await Task.sleep(nanoseconds: 150_000_000)
                 proxy.scrollTo(app.progress.nextFloor, anchor: .center)
             }
         }

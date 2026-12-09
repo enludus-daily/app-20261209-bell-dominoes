@@ -2,6 +2,15 @@
 STRING_ARGS = {"product.displayPrice"}
 
 EN = {
+    "鐘 %lld": "Bells %lld",
+    "花瓶 %lld": "Vases %lld",
+    "置き場 %lld": "Spots %lld",
+    "駒 %lld": "Pieces %lld",
+    "ふつうのドミノは段の端から斜め下へ倒れる。穴をこえるなら重いドミノ": "A plain domino at a ledge falls down into the pit. Use a heavy one to reach across",
+    "ばねは、倒れてきた向きの 1 段上を打つ": "A spring hits the cell one step up, in the same direction",
+    "玉は転がって段を落ち、最初に当たった物を倒す": "A ball rolls, drops down ledges and knocks over the first thing it hits",
+    "鐘は鳴ると、揺れでとなりも打つ。鐘のすぐ先に駒を置くと花瓶まで届くことがある": "A ringing bell swings into the next cell. A piece right after a bell can carry the chain into a vase",
+    "駒は全部使う。置き場のいくつかは、おとり": "You'll use every piece. Some spots are decoys",
     "%lld 回目で鳴らしきった": "Rang them all on push %lld",
     "%lld 日前の階": "Floor from %lld days ago",
     "残り %lld": "%lld left",

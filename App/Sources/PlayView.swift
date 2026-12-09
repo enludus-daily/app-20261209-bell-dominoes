@@ -21,6 +21,7 @@ struct PlayView: View {
                     .frame(maxWidth: .infinity)
                     VStack(spacing: 14) {
                         shelf
+                        floorNotes
                         hintPanel
                         Spacer(minLength: 0)
                         controls
@@ -34,6 +35,7 @@ struct PlayView: View {
                     board
                     melodyPanel
                     shelf
+                    floorNotes
                     Spacer(minLength: 0)
                 }
                 .padding(.horizontal, 14)
@@ -209,6 +211,52 @@ struct PlayView: View {
         .frame(maxWidth: .infinity)
     }
 
+    /// この階の中身と、気をつけること（画面の下を空けない）
+    private var floorNotes: some View {
+        let lv = model.level
+        return VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 8) {
+                noteChip(icon: "bell.fill", Text("鐘 \(lv.bells.count)"))
+                noteChip(icon: "drop.fill", Text("花瓶 \(lv.vases.count)"))
+                noteChip(icon: "square.dashed", Text("置き場 \(lv.spots.count)"))
+                noteChip(icon: "square.stack.3d.up.fill", Text("駒 \(lv.pieceCount)"))
+            }
+            ForEach(tips, id: \.self) { tip in
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Image(systemName: "lightbulb.fill").font(.caption2).foregroundStyle(Theme.brass)
+                    Text(tip)
+                        .font(Theme.caption)
+                        .foregroundStyle(Theme.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .stonePanel(padding: 12)
+    }
+
+    private func noteChip(icon: String, _ text: Text) -> some View {
+        HStack(spacing: 3) {
+            Image(systemName: icon).font(.system(size: 10)).foregroundStyle(Theme.brass)
+            text.font(.system(size: 12, weight: .semibold)).foregroundStyle(Theme.ink).lineLimit(1).minimumScaleFactor(0.7)
+        }
+        .padding(.horizontal, 8)
+        .padding(.vertical, 5)
+        .frame(maxWidth: .infinity)
+        .background(Capsule().fill(Theme.wall))
+    }
+
+    private var tips: [LocalizedStringKey] {
+        let lv = model.level
+        var out: [LocalizedStringKey] = []
+        if (lv.inventory[.heavy] ?? 0) > 0 { out.append("ふつうのドミノは段の端から斜め下へ倒れる。穴をこえるなら重いドミノ") }
+        if (lv.inventory[.spring] ?? 0) > 0 || lv.rows.joined().contains("^") { out.append("ばねは、倒れてきた向きの 1 段上を打つ") }
+        if lv.rows.joined().contains("O") { out.append("玉は転がって段を落ち、最初に当たった物を倒す") }
+        if !lv.vases.isEmpty { out.append("鐘は鳴ると、揺れでとなりも打つ。鐘のすぐ先に駒を置くと花瓶まで届くことがある") }
+        if out.isEmpty { out.append("駒は全部使う。置き場のいくつかは、おとり") }
+        return Array(out.prefix(2))
+    }
+
     private var hintPanel: some View {
         VStack(alignment: .leading, spacing: 6) {
             Text("遊び方")
@@ -286,7 +334,7 @@ struct PieceChip: View {
                         .foregroundStyle(selected ? Theme.inkDark : Theme.ink)
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
-                    Text("× \(remaining)")
+                    Text("× \(max(remaining, 0))")
                         .font(Theme.number(17))
                         .foregroundStyle(selected ? Theme.inkDark : Theme.ink)
                         .contentTransition(.numericText())

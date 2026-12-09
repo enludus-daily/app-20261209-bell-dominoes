@@ -67,7 +67,7 @@ struct OnboardingView: View {
         let result = tick >= 0 ? Chain.run(Self.sample, placed: placed) : nil
         return VStack(spacing: 16) {
             BoardCanvas(level: Self.sample, placed: placed, result: result, tick: tick)
-                .aspectRatio(9.0 / 5.0, contentMode: .fit)
+                .aspectRatio(9.0 / 7.0, contentMode: .fit)
                 .clipShape(RoundedRectangle(cornerRadius: Theme.radiusPanel, style: .continuous))
                 .overlay(RoundedRectangle(cornerRadius: Theme.radiusPanel, style: .continuous).strokeBorder(Theme.stone, lineWidth: 2))
             VStack(alignment: .leading, spacing: 8) {

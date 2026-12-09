@@ -183,18 +183,32 @@ struct BoardCanvas: View {
         }
     }
 
-    private func fallAngle(_ fall: (dir: Int, time: Int)?) -> Double {
+    /// 倒れたあとの傾き：となりに物があればもたれる、石ならわずか、空きなら寝る
+    private func restingAngle(at p: GridPoint, dir: Int) -> Double {
+        let q = GridPoint(p.x + dir, p.y)
+        guard Level.inside(q) else { return 12 }
+        if placed[q] != nil { return 32 }
+        switch level.cell(q) {
+        case .stone: return 10
+        case .empty, .spot: return 88
+        case .vase, .bell: return 26
+        default: return 32
+        }
+    }
+
+    private func fallAngle(_ fall: (dir: Int, time: Int)?, at p: GridPoint) -> Double {
         guard let fall else { return 0 }
         let f = min(max(tick - Double(fall.time), 0), 1)
         let eased = f * f * (3 - 2 * f)
-        return Double(fall.dir) * 74 * eased
+        return Double(fall.dir) * restingAngle(at: p, dir: fall.dir) * eased
     }
 
     private func drawDomino(_ ctx: inout GraphicsContext, _ r: CGRect, g: BoardGeometry, fall: (dir: Int, time: Int)?,
                             heavy: Bool, start: Bool, fixed: Bool = false, startDir: Int = 1) {
         let w = g.cell * (heavy ? 0.36 : 0.28)
         let h = g.cell * 0.92
-        let angle = fallAngle(fall)
+        let p = g.point(at: CGPoint(x: r.midX, y: r.midY)) ?? GridPoint(0, 0)
+        let angle = fallAngle(fall, at: p)
         let dir = fall?.dir ?? startDir
         let pivot = CGPoint(x: r.midX + CGFloat(dir) * w / 2, y: r.maxY)
         var c = ctx

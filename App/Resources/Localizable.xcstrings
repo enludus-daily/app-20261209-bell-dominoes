@@ -241,6 +241,26 @@
         }
       }
     },
+    "ばねは、倒れてきた向きの 1 段上を打つ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A spring hits the cell one step up, in the same direction"
+          }
+        }
+      }
+    },
+    "ふつうのドミノは段の端から斜め下へ倒れる。穴をこえるなら重いドミノ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A plain domino at a ledge falls down into the pit. Use a heavy one to reach across"
+          }
+        }
+      }
+    },
     "やり直す": {
       "localizations": {
         "en": {
@@ -591,6 +611,16 @@
         }
       }
     },
+    "玉は転がって段を落ち、最初に当たった物を倒す": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A ball rolls, drops down ledges and knocks over the first thing it hits"
+          }
+        }
+      }
+    },
     "登った階": {
       "localizations": {
         "en": {
@@ -637,6 +667,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld-day streak"
+          }
+        }
+      }
+    },
+    "置き場 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spots %lld"
           }
         }
       }
@@ -697,6 +737,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Place"
+          }
+        }
+      }
+    },
+    "花瓶 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vases %lld"
           }
         }
       }
@@ -841,6 +891,16 @@
         }
       }
     },
+    "鐘 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bells %lld"
+          }
+        }
+      }
+    },
     "鐘 %lld 個のうち %lld 個が鳴った": {
       "localizations": {
         "en": {
@@ -931,6 +991,16 @@
         }
       }
     },
+    "鐘は鳴ると、揺れでとなりも打つ。鐘のすぐ先に駒を置くと花瓶まで届くことがある": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A ringing bell swings into the next cell. A piece right after a bell can carry the chain into a vase"
+          }
+        }
+      }
+    },
     "閉じる": {
       "localizations": {
         "en": {
@@ -947,6 +1017,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sound & haptics"
+          }
+        }
+      }
+    },
+    "駒 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pieces %lld"
+          }
+        }
+      }
+    },
+    "駒は全部使う。置き場のいくつかは、おとり": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You'll use every piece. Some spots are decoys"
           }
         }
       }
