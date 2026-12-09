@@ -120,12 +120,10 @@ struct ScreenshotScene: View {
             if let model { NavigationStack { PlayView(model: model) } }
         case "wide":
             if let model {
-                NavigationStack { PlayView(model: model) }
-                    .environment(\.horizontalSizeClass, .regular)
+                WideFrame { NavigationStack { PlayView(model: model) } }
             }
         case "widehome":
-            NavigationStack { HomeView() }
-                .environment(\.horizontalSizeClass, .regular)
+            WideFrame { NavigationStack { HomeView().toolbar(.hidden, for: .navigationBar) } }
         default:
             NavigationStack { HomeView().toolbar(.hidden, for: .navigationBar) }
         }
@@ -158,5 +156,23 @@ struct ScreenshotScene: View {
         }
         model = m
         ready = true
+    }
+}
+
+/// 広い画面（iPhone Duo の内側）の並びを、普通の画面に縮めて撮る
+struct WideFrame<Content: View>: View {
+    @ViewBuilder let content: () -> Content
+    var body: some View {
+        GeometryReader { proxy in
+            let size = CGSize(width: 900, height: 640)
+            let scale = proxy.size.width / size.width
+            content()
+                .environment(\.horizontalSizeClass, .regular)
+                .frame(width: size.width, height: size.height)
+                .scaleEffect(scale, anchor: .topLeading)
+                .frame(width: proxy.size.width, height: size.height * scale, alignment: .topLeading)
+                .frame(maxHeight: .infinity, alignment: .center)
+        }
+        .background(Theme.wall.ignoresSafeArea())
     }
 }
