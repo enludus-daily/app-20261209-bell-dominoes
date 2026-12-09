@@ -2,6 +2,7 @@
 STRING_ARGS = {"product.displayPrice"}
 
 EN = {
+    "高い所の鐘ほど高い音。鳴った順に旋律になる": "Higher bells ring higher notes, in the order they ring",
     "鐘 %lld": "Bells %lld",
     "花瓶 %lld": "Vases %lld",
     "置き場 %lld": "Spots %lld",

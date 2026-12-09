@@ -1041,6 +1041,16 @@
         }
       }
     },
+    "高い所の鐘ほど高い音。鳴った順に旋律になる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Higher bells ring higher notes, in the order they ring"
+          }
+        }
+      }
+    },
     "鳴った鐘 %lld / %lld": {
       "localizations": {
         "en": {

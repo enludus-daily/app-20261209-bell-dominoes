@@ -253,8 +253,9 @@ struct PlayView: View {
         if (lv.inventory[.spring] ?? 0) > 0 || lv.rows.joined().contains("^") { out.append("ばねは、倒れてきた向きの 1 段上を打つ") }
         if lv.rows.joined().contains("O") { out.append("玉は転がって段を落ち、最初に当たった物を倒す") }
         if !lv.vases.isEmpty { out.append("鐘は鳴ると、揺れでとなりも打つ。鐘のすぐ先に駒を置くと花瓶まで届くことがある") }
-        if out.isEmpty { out.append("駒は全部使う。置き場のいくつかは、おとり") }
-        return Array(out.prefix(2))
+        out.append("駒は全部使う。置き場のいくつかは、おとり")
+        out.append("高い所の鐘ほど高い音。鳴った順に旋律になる")
+        return Array(out.prefix(3))
     }
 
     private var hintPanel: some View {
