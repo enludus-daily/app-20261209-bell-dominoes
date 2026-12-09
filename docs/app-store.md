@@ -4,25 +4,25 @@
 
 | 項目 | 内容 |
 |---|---|
-| Bundle ID | com.enludus.daily.___ |
-| アプリ名 | （毎日のセッションが決める。本人の許可 2026-11-04） |
+| Bundle ID | com.enludus.daily.032 |
+| アプリ名 | 鐘の塔ドミノ / Belltower Dominoes（AI が決めた。本人の許可 2026-11-04） |
 | サポート URL | https://github.com/enludus-daily/app-20261209-bell-dominoes/issues |
 | プライバシーポリシー URL | https://github.com/enludus-daily/app-20261209-bell-dominoes/blob/main/PRIVACY.md |
-| 年齢区分の答え | （暴力・ギャンブル・Web 閲覧・生成 AI などの有無。API では入れないので本人が入力） |
+| 年齢区分の答え | すべて「なし」の想定（暴力・ギャンブル・Web 閲覧・生成 AI・ユーザー間のやりとりなし）。4+ |
 | 輸出コンプライアンス | `ITSAppUsesNonExemptEncryption = NO`（標準の暗号だけ。ビルドの答えは asc が NO で入れる） |
 
 ## 審査の危険
 
-- 4.3(b) の種類に当たらない理由：
-- 既存のアプリとの意味のある違い：
-- 長く使える価値（4.2）：
-- 他社の名前・商標・見た目を使っていないか：
-- Apple Intelligence を使う場合、使えない端末での動き：
+- 4.3(b) の種類に当たらない理由：懐中電灯・効果音・占いなどではなく、手で組んだ 160 面と決まり（ドミノ・重いドミノ・ばね・玉・鐘・花瓶）を持つ推理のパズル。前の毎日のアプリ（刺繍のノノグラム・調味料当てなど）とは遊びも見た目も違う
+- 既存のアプリとの意味のある違い：置けるドミノの数が決まり、鐘が鳴るたびに音が重なって旋律になる。塔を登るほど部品が増える
+- 長く使える価値（4.2）：毎日の階（全員同じ）と、100 階の塔を登る積み上げ
+- 他社の名前・商標・見た目を使っていないか：名前・説明・キーワードに他社の名前・商標を入れていない（「ピタゴラ」なども入れない）。絵はすべて自作の Canvas
+- Apple Intelligence：使わない
 
-## 収益の道筋（本人が選ぶ）
+## 収益の道筋
 
-- 候補：なし / 投げ銭（StoreKit 2）/ 買い切り（StoreKit 2）/ 広告（AdMob。公開後に AdMob の登録・審査・app-ads.txt・プライバシー申告の変更が要る）
-- 理由：
+- 買い切りの Pro ¥480（StoreKit 2、`docs/products.json`）。勝算の表は README の「課金」
+- 広告なし
 
 ## App プライバシーの答え（下書き。申告は本人。公開 API がない）
 
@@ -32,10 +32,11 @@
 
 ## スクリーンショット
 
-CI の artifact `screenshots`（iPhone Duo のシミュレータ）。足りない画面は本人と相談。
+CI の artifact `screenshots`（iPhone Duo のシミュレータ）。`home play chain result fail paywall` の日本語・英語。
 
 ## 本人がすること
 
+- [ ] 枠 032 の App を App Store Connect に足す（足したら products → TestFlight → metadata を出せる）
 - [ ] App プライバシーを申告する（API がない）
 - [ ] 年齢区分を答える
 - [ ] TestFlight で動作を確かめる（内部テストのグループ `daily-internal` に自動で配信される）

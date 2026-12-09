@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
-  "secondaryCategory": "",
+  "name": "鐘の塔ドミノ",
+  "subtitle": "置いて押して、鐘の旋律をつなぐ",
+  "primaryCategory": "GAMES",
+  "secondaryCategory": "ENTERTAINMENT",
   "supportUrl": "https://github.com/enludus-daily/app-20261209-bell-dominoes/issues",
   "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261209-bell-dominoes/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "keywords": "ドミノ,ドミノ倒し,連鎖,鐘,パズル,からくり,仕掛け,塔,旋律,音,脳トレ,毎日,考える,オフライン",
+  "promotionalText": "限られた数のドミノを置いて、最初の 1 枚を押す。連鎖で塔の鐘を全部鳴らせ。鐘が鳴るたびに音が重なって旋律になる。花瓶は倒すな。",
+  "description": "夕方の石造りの鐘楼。限られた数のドミノを置いて、最初の 1 枚を押すと連鎖が始まります。塔の鐘を全部鳴らせばその階は登りきり。花瓶まで倒すと失敗です。\n\n■ 置く → 押す → 見る\n光る置き場にドミノを置いて「押す」。1 マスずれると連鎖はそこで止まります。鐘が鳴るたびに音が重なり、全部鳴ると短い旋律になります。\n\n■ 部品が増えていく塔\n・ドミノ：となりのマスを倒す\n・重いドミノ：空きを 1 マスこえて届く（穴の下の花瓶に注意）\n・ばね：1 段上のマスを打つ\n・玉：転がって段を落ちる\n\n■ 毎日の階\n毎日、全員に同じ 1 階。続けた日数と、答えを出さない共有。\n\n■ 無料で 40 階\n塔の 40 階と毎日の階は無料。Pro（買い切り）で 100 階まで、過ぎた 30 日の階、鐘の音色（ガラス・木）。41 階は買う前に 1 回試せます。\n\n■ 安心\n広告なし・ログインなし。記録は端末の中だけに保存し、外へ送りません。",
+  "whatToTest": "1. 案内（3 ページ）のあと「1 階を登る」。光る置き場をタップしてドミノを置き、「押す」で連鎖を見る。\n2. 鐘が鳴る音・振動、花瓶が割れたときの揺れと「置き直す」。\n3. ホームの「今日の階」、過ぎた日の札（Pro でない場合は Pro の画面が出る）。\n4. 設定 > Pro について から購入と「購入を復元」（サンドボックス）。購入後に 41 階より上と鐘の音色が開くこと。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Belltower Dominoes",
+    "subtitle": "Place, push, ring the melody",
+    "keywords": "domino,dominoes,chain reaction,bell,puzzle,physics,contraption,tower,melody,brain,daily,offline",
+    "promotionalText": "Place a limited number of dominoes, push the first one, and let the chain ring every bell in the tower. Each bell adds a note to the melody. Just don't break the vases.",
+    "description": "A stone bell tower at dusk. Place a limited number of dominoes, push the first one, and watch the chain reaction. Ring every bell to clear the floor. Knock over a vase and it's back to the drawing board.\n\nPLACE, PUSH, WATCH\nTap the glowing spots to place pieces, then hit Push. One cell off and the chain stops right there. Every bell adds a note, and ringing them all plays a short melody.\n\nA TOWER OF NEW PARTS\n- Domino: topples the next cell\n- Heavy domino: reaches over a one-cell gap (mind the vase in the pit)\n- Spring: hits one step up\n- Ball: rolls and drops down ledges\n\nTODAY'S FLOOR\nThe same floor for everyone, every day. Keep your streak and share your result without spoilers.\n\n40 FLOORS FREE\nThe first 40 floors and Today's Floor are free. Pro (one-time purchase) opens floors up to 100, the last 30 days of Today's Floor, and glass and wooden bells. Try floor 41 once before you buy.\n\nNo ads, no login. Your records stay on your device."
   }
 }

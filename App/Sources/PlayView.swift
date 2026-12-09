@@ -52,7 +52,7 @@ struct PlayView: View {
         .sensoryFeedback(trigger: model.shatterCount) { _, new in app.settings.haptics && new > 0 ? .error : nil }
         .sensoryFeedback(trigger: winCount) { _, _ in app.settings.haptics ? .success : nil }
         .onAppear {
-            model.onFinish = { [weak app, weak model] result in
+            model.onFinish = { [weak app = self.app, weak model = self.model] result in
                 guard let app, let model else { return }
                 app.record(model.stage, result: result, pushes: model.pushes)
                 if result.isWin { winCount += 1 }
