@@ -12,6 +12,7 @@ struct HomeView: View {
                     VStack(spacing: 12) {
                         header
                         towerScroll
+                            .frame(maxWidth: 440)
                     }
                     VStack(spacing: 14) {
                         dailyCard
